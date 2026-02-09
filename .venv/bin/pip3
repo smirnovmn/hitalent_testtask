@@ -1,4 +1,4 @@
-#!/Users/mikhail/DEV/hitalent_testtask/.venv/bin/python
+#!/Users/mikhail/DEV/hitalent_testtask/.venv/bin/python3.12
 import sys
 from pip._internal.cli.main import main
 if __name__ == '__main__':

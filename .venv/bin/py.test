@@ -1,6 +1,7 @@
-#!/Users/mikhail/DEV/hitalent_testtask/.venv/bin/python
+#!/Users/mikhail/DEV/hitalent_testtask/.venv/bin/python3.12
 import sys
 from pytest import console_main
 if __name__ == '__main__':
-    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
     sys.exit(console_main())
