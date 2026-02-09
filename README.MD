@@ -34,9 +34,13 @@
 ## Запуск проекта
 
 ### Docker
-
+Собрать образы:
 ```bash
 docker-compose up --build
+```
+Применить миграции внутри самого контейнера:
+```bash
+docker-compose exec web alembic upgrade head
 ```
 
 После запуска:
